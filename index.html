@@ -1,0 +1,2812 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Custom Websites für Startups die verkaufen. 20+ erfolgreiche Projekte, 100% Kundenzufriedenheit.">
+    
+    <title>VeloWeb - Websites die nicht nur gut aussehen, sondern verkaufen</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <style>/* ========================================
+   VELOWEB - MODERN STARTUP WEBSITE
+   ======================================== */
+
+/* ========== CSS VARIABLES ========== */
+:root {
+    /* Colors */
+    --primary: #FF6B35;
+    --secondary: #0A2540;
+    --accent: #00D9FF;
+    --white: #FFFFFF;
+    --off-white: #F8F9FA;
+    --gray-100: #F3F4F6;
+    --gray-200: #E5E7EB;
+    --gray-400: #9CA3AF;
+    --gray-600: #4B5563;
+    --gray-800: #1F2937;
+    --black: #0D0D0D;
+    
+    /* Typography */
+    --font-display: 'Sora', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Spacing */
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 2rem;
+    --space-xl: 3rem;
+    --space-2xl: 4rem;
+    --space-3xl: 6rem;
+    
+    /* Radius */
+    --radius-sm: 0.5rem;
+    --radius-md: 1rem;
+    --radius-lg: 1.5rem;
+    --radius-xl: 2rem;
+    
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
+    --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+    --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+    --shadow-xl: 0 20px 25px rgba(0,0,0,0.15);
+    
+    /* Transitions */
+    --transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ========== RESET & BASE ========== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--gray-800);
+    background: var(--white);
+}
+
+/* ========== TYPOGRAPHY ========== */
+h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--secondary);
+}
+
+h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+h3 { font-size: clamp(1.25rem, 2.5vw, 1.75rem); }
+
+p { line-height: 1.7; }
+
+strong { font-weight: 600; color: var(--primary); }
+
+.gradient-text {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* ========== LAYOUT ========== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--space-lg);
+}
+
+section {
+    padding: var(--space-3xl) 0;
+}
+
+/* ========== BUTTONS ========== */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: 1rem 2rem;
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1rem;
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    border: none;
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.btn-small {
+    padding: 0.75rem 1.5rem;
+    font-size: 0.9375rem;
+}
+
+.btn-large {
+    padding: 1.125rem 2.25rem;
+    font-size: 1.0625rem;
+}
+
+.btn-primary {
+    background: var(--primary);
+    color: var(--white);
+    box-shadow: 0 4px 12px rgba(255, 107, 53, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 107, 53, 0.4);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: var(--secondary);
+    border: 2px solid var(--gray-200);
+}
+
+.btn-secondary:hover {
+    border-color: var(--primary);
+    color: var(--primary);
+}
+
+.btn-white {
+    background: var(--white);
+    color: var(--secondary);
+}
+
+.btn-white:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* ========== NAVIGATION ========== */
+.nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--gray-200);
+    padding: var(--space-sm) 0;
+}
+
+.nav-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: var(--white);
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-sm);
+}
+
+.logo-text {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.25rem;
+}
+
+.logo-text .velo {
+    color: var(--secondary);
+}
+
+.logo-text .web {
+    color: var(--primary);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+.nav-link {
+    color: var(--gray-600);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+    padding-top: calc(var(--space-3xl) + 70px);
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(180deg, var(--off-white) 0%, var(--white) 100%);
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-xs);
+    padding: 0.5rem 1rem;
+    background: rgba(0, 217, 255, 0.1);
+    border: 1px solid var(--accent);
+    border-radius: 2rem;
+    color: var(--secondary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    margin-bottom: var(--space-lg);
+}
+
+.badge-dot {
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.hero-title {
+    margin-bottom: var(--space-md);
+}
+
+.hero-text {
+    font-size: 1.125rem;
+    color: var(--gray-600);
+    margin-bottom: var(--space-xl);
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-cta {
+    display: flex;
+    gap: var(--space-sm);
+    justify-content: center;
+    margin-bottom: var(--space-xl);
+    flex-wrap: wrap;
+}
+
+.hero-stats {
+    display: flex;
+    gap: var(--space-xl);
+    justify-content: center;
+    padding-top: var(--space-xl);
+    border-top: 1px solid var(--gray-200);
+}
+
+.stat {
+    text-align: center;
+}
+
+.stat-number {
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.stat-label {
+    font-size: 0.875rem;
+    color: var(--gray-600);
+    font-weight: 500;
+}
+
+/* ========== SECTIONS ========== */
+.section-header {
+    text-align: center;
+    margin-bottom: var(--space-2xl);
+}
+
+.section-header.center {
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-badge {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background: rgba(255, 107, 53, 0.1);
+    color: var(--primary);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-radius: 2rem;
+    margin-bottom: var(--space-sm);
+}
+
+.section-title {
+    margin-bottom: var(--space-md);
+}
+
+.section-title.white {
+    color: var(--white);
+}
+
+/* ========== WHY SECTION ========== */
+.why-section {
+    background: var(--white);
+}
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--space-lg);
+}
+
+.feature-card {
+    padding: var(--space-xl);
+    background: var(--off-white);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition);
+    border: 2px solid transparent;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-xl);
+}
+
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: var(--space-md);
+}
+
+.card-title {
+    margin-bottom: var(--space-sm);
+}
+
+.card-text {
+    color: var(--gray-600);
+}
+
+/* ========== PROCESS SECTION ========== */
+.process-section {
+    background: var(--off-white);
+}
+
+.process-steps {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.process-step {
+    display: flex;
+    gap: var(--space-lg);
+    margin-bottom: var(--space-2xl);
+}
+
+.step-number {
+    flex-shrink: 0;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-display);
+    font-size: 2rem;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--white);
+    border-radius: 50%;
+    border: 3px solid var(--primary);
+}
+
+.step-content h3 {
+    margin-bottom: var(--space-sm);
+}
+
+.step-content ul {
+    list-style: none;
+}
+
+.step-content li {
+    padding: 0.5rem 0;
+    color: var(--gray-600);
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.step-content li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: bold;
+}
+
+/* ========== FOR WHOM SECTION ========== */
+.for-whom-section {
+    background: var(--white);
+}
+
+.for-whom-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-2xl);
+}
+
+.checklist {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.check-item {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+    padding: var(--space-md);
+    background: var(--off-white);
+    border-radius: var(--radius-md);
+    transition: var(--transition);
+}
+
+.check-item:hover {
+    transform: translateX(8px);
+    box-shadow: var(--shadow-md);
+}
+
+.check-icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    stroke: var(--accent);
+}
+
+.anti-sell-box {
+    padding: var(--space-xl);
+    background: var(--off-white);
+    border-radius: var(--radius-lg);
+    border: 2px solid var(--gray-200);
+}
+
+.anti-sell-box h3 {
+    margin-bottom: var(--space-md);
+    font-size: 1.25rem;
+}
+
+.anti-sell-box ul {
+    list-style: none;
+}
+
+.anti-sell-box li {
+    padding: var(--space-xs) 0;
+    color: var(--gray-600);
+}
+
+.anti-sell-box li::before {
+    content: '✗ ';
+    color: var(--primary);
+    font-weight: bold;
+}
+
+/* ========== ABOUT SECTION ========== */
+.about-section {
+    background: var(--off-white);
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-text {
+    font-size: 1.125rem;
+    color: var(--gray-600);
+    margin: var(--space-lg) 0 var(--space-xl);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--space-md);
+}
+
+.benefit {
+    padding: var(--space-lg);
+    background: var(--white);
+    border-radius: var(--radius-md);
+    text-align: center;
+    transition: var(--transition);
+}
+
+.benefit:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.benefit-icon {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-sm);
+}
+
+/* ========== CTA SECTION ========== */
+.cta-section {
+    background: var(--secondary);
+    color: var(--white);
+}
+
+.cta-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.cta-text {
+    font-size: 1.125rem;
+    color: rgba(255, 255, 255, 0.9);
+    margin: var(--space-lg) 0 var(--space-xl);
+}
+
+.cta-buttons {
+    display: flex;
+    gap: var(--space-sm);
+    justify-content: center;
+    margin-bottom: var(--space-2xl);
+    flex-wrap: wrap;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: var(--space-xl) auto 0;
+    padding: var(--space-xl);
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-lg);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.form-divider {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.875rem;
+    margin-bottom: var(--space-lg);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--radius-sm);
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 1rem;
+    margin-bottom: var(--space-sm);
+    transition: var(--transition);
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-sm);
+}
+
+.contact-form button {
+    width: 100%;
+    justify-content: center;
+}
+
+/* ========== FOOTER ========== */
+.footer {
+    background: var(--gray-800);
+    color: var(--white);
+    padding: var(--space-2xl) 0 var(--space-lg);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: var(--space-2xl);
+    margin-bottom: var(--space-lg);
+}
+
+.footer-brand p {
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: var(--space-sm);
+}
+
+.footer-links {
+    display: flex;
+    gap: var(--space-2xl);
+}
+
+.footer-col h4 {
+    margin-bottom: var(--space-sm);
+    color: var(--white);
+}
+
+.footer-col p,
+.footer-col a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    display: block;
+    margin-bottom: var(--space-xs);
+    transition: var(--transition);
+}
+
+.footer-col a:hover {
+    color: var(--accent);
+}
+
+.footer-bottom {
+    padding-top: var(--space-lg);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.875rem;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 968px) {
+    .for-whom-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .process-step {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-menu {
+        gap: var(--space-sm);
+    }
+    
+    .hero {
+        padding-top: calc(var(--space-2xl) + 70px);
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+    }
+    
+    .hero-stats {
+        flex-wrap: wrap;
+        gap: var(--space-md);
+    }
+    
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-links {
+        flex-direction: column;
+        gap: var(--space-lg);
+    }
+}
+
+/* ========================================
+   SCROLL ANIMATIONS & MICRO-INTERACTIONS
+   ======================================== */
+
+/* Fade in from bottom on scroll */
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.scroll-reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Stagger animation delays */
+.scroll-reveal:nth-child(1) { transition-delay: 0.1s; }
+.scroll-reveal:nth-child(2) { transition-delay: 0.2s; }
+.scroll-reveal:nth-child(3) { transition-delay: 0.3s; }
+.scroll-reveal:nth-child(4) { transition-delay: 0.4s; }
+.scroll-reveal:nth-child(5) { transition-delay: 0.5s; }
+
+/* Hero entrance animations */
+.hero-content > * {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+.badge { animation-delay: 0.1s; }
+.hero-title { animation-delay: 0.3s; }
+.hero-text { animation-delay: 0.5s; }
+.hero-cta { animation-delay: 0.7s; }
+.hero-stats { animation-delay: 0.9s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Section titles slide in */
+.section-title {
+    opacity: 0;
+    transform: translateX(-20px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.section-title.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Floating animation for badges */
+.badge {
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/* Number counter animation */
+.stat-number {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.stat:hover .stat-number {
+    transform: scale(1.1);
+}
+
+/* Card hover lift effect with shadow */
+.feature-card {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-card:hover {
+    transform: translateY(-12px) scale(1.02);
+}
+
+/* Process step entrance */
+.process-step {
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.process-step.active {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.process-step:nth-child(1) { transition-delay: 0.1s; }
+.process-step:nth-child(2) { transition-delay: 0.3s; }
+.process-step:nth-child(3) { transition-delay: 0.5s; }
+
+/* Step number pulse on hover */
+.step-number {
+    transition: all 0.3s ease;
+}
+
+.process-step:hover .step-number {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 8px 16px rgba(255, 107, 53, 0.3);
+}
+
+/* Checklist items slide from left */
+.check-item {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.check-item:hover {
+    transform: translateX(12px);
+    background: var(--white);
+}
+
+.check-icon {
+    transition: all 0.3s ease;
+}
+
+.check-item:hover .check-icon {
+    transform: scale(1.2);
+    stroke: var(--primary);
+}
+
+/* Benefit cards scale on hover */
+.benefit {
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.benefit:hover {
+    transform: translateY(-8px) scale(1.05);
+}
+
+.benefit-icon {
+    transition: all 0.3s ease;
+}
+
+.benefit:hover .benefit-icon {
+    transform: scale(1.2) rotate(10deg);
+}
+
+/* Button shine effect */
+.btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.btn:hover::before {
+    width: 300px;
+    height: 300px;
+}
+
+/* SVG arrows animate on button hover */
+.btn svg {
+    transition: transform 0.3s ease;
+}
+
+.btn:hover svg {
+    transform: translateX(4px);
+}
+
+/* Form inputs grow on focus */
+.contact-form input,
+.contact-form textarea {
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    transform: scale(1.02);
+}
+
+/* Nav logo bounce on hover */
+.logo {
+    transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.logo:hover {
+    transform: scale(1.08) rotate(-2deg);
+}
+
+.logo-icon {
+    transition: all 0.3s ease;
+}
+
+.logo:hover .logo-icon {
+    transform: rotate(10deg);
+}
+
+/* Smooth background gradient animation */
+.hero {
+    background: linear-gradient(180deg, var(--off-white) 0%, var(--white) 100%);
+    position: relative;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 50%, rgba(0, 217, 255, 0.05) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(255, 107, 53, 0.05) 0%, transparent 50%);
+    animation: gradientShift 8s ease infinite alternate;
+    pointer-events: none;
+}
+
+@keyframes gradientShift {
+    0% { opacity: 0.3; }
+    100% { opacity: 0.6; }
+}
+
+/* Parallax scroll effect for sections */
+@media (min-width: 768px) {
+    .section-header {
+        transform: translateY(0);
+        transition: transform 0.1s ease-out;
+    }
+}
+
+/* Anti-sell box subtle pulse */
+.anti-sell-box {
+    animation: subtlePulse 4s ease-in-out infinite;
+}
+
+@keyframes subtlePulse {
+    0%, 100% { box-shadow: 0 0 0 rgba(255, 107, 53, 0); }
+    50% { box-shadow: 0 0 20px rgba(255, 107, 53, 0.1); }
+}
+
+/* Disable animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+/* ========================================
+   ADDITIONAL SECTIONS
+   ======================================== */
+
+/* WhatsApp Button */
+.whatsapp-button {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    background: #25D366;
+    color: var(--white);
+    padding: 1rem 1.5rem;
+    border-radius: 3rem;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.4);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    text-decoration: none;
+    z-index: 999;
+    transition: all var(--transition);
+}
+
+.whatsapp-button:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+}
+
+.whatsapp-button svg {
+    width: 24px;
+    height: 24px;
+}
+
+@media (max-width: 768px) {
+    .whatsapp-button {
+        padding: 0.875rem 1.25rem;
+        font-size: 0.875rem;
+    }
+    
+    .whatsapp-button span {
+        display: none;
+    }
+}
+
+/* Hero Badges */
+.hero-badges {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+    margin-bottom: var(--space-xl);
+    align-items: center;
+}
+
+.hero-badge-item {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    color: var(--gray-600);
+}
+
+.hero-badge-item svg {
+    width: 20px;
+    height: 20px;
+    stroke: var(--accent);
+}
+
+/* Pricing Section */
+.pricing-section {
+    background: var(--off-white);
+}
+
+.pricing-card {
+    max-width: 700px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-2xl);
+    box-shadow: var(--shadow-xl);
+    border: 2px solid transparent;
+    transition: all var(--transition);
+}
+
+.pricing-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-8px);
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: var(--space-xl);
+    padding-bottom: var(--space-xl);
+    border-bottom: 2px solid var(--gray-200);
+}
+
+.price-old {
+    font-size: 0.875rem;
+    color: var(--gray-400);
+    text-decoration: line-through;
+    margin-bottom: var(--space-sm);
+}
+
+.price-main {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-sm);
+}
+
+.price-currency {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--gray-600);
+}
+
+.price-amount {
+    font-family: var(--font-display);
+    font-size: 4rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.price-subtitle {
+    color: var(--gray-600);
+    font-size: 1.125rem;
+}
+
+.pricing-features {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+}
+
+.pricing-feature {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    padding: var(--space-sm);
+    background: var(--off-white);
+    border-radius: var(--radius-sm);
+    transition: var(--transition);
+}
+
+.pricing-feature:hover {
+    background: rgba(0, 217, 255, 0.1);
+    transform: translateX(8px);
+}
+
+.pricing-feature svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--accent);
+    flex-shrink: 0;
+}
+
+/* Comparison Table */
+.comparison-section {
+    background: var(--white);
+}
+
+.comparison-table {
+    max-width: 900px;
+    margin: 0 auto;
+    background: var(--white);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+}
+
+.comparison-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.comparison-row:last-child {
+    border-bottom: none;
+}
+
+.comparison-row.header {
+    background: var(--secondary);
+    color: var(--white);
+}
+
+.comparison-row.header .comparison-cell {
+    font-weight: 700;
+    font-family: var(--font-display);
+}
+
+.comparison-cell {
+    padding: var(--space-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.comparison-cell.highlight {
+    background: rgba(0, 217, 255, 0.05);
+    font-weight: 600;
+    color: var(--secondary);
+}
+
+.comparison-row.header .comparison-cell.highlight {
+    background: var(--primary);
+    color: var(--white);
+}
+
+.comparison-cell svg {
+    width: 20px;
+    height: 20px;
+    stroke: var(--accent);
+}
+
+.comparison-cell:first-child {
+    justify-content: flex-start;
+    text-align: left;
+}
+
+@media (max-width: 768px) {
+    .comparison-table {
+        font-size: 0.875rem;
+    }
+    
+    .comparison-cell {
+        padding: var(--space-sm);
+    }
+}
+
+/* FAQ Section */
+.faq-section {
+    background: var(--off-white);
+}
+
+.faq-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: var(--white);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-sm);
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.faq-item:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.faq-question {
+    width: 100%;
+    padding: var(--space-lg);
+    background: none;
+    border: none;
+    text-align: left;
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--secondary);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-md);
+    transition: var(--transition);
+}
+
+.faq-question:hover {
+    color: var(--primary);
+}
+
+.faq-icon {
+    flex-shrink: 0;
+    stroke: var(--primary);
+    transition: transform var(--transition);
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(180deg);
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.4s ease;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 500px;
+    padding: 0 var(--space-lg) var(--space-lg);
+}
+
+.faq-answer p {
+    color: var(--gray-600);
+    line-height: 1.7;
+}
+
+/* CTA Section Additions */
+.urgency-badge {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background: rgba(255, 107, 53, 0.1);
+    color: var(--primary);
+    border-radius: 2rem;
+    font-weight: 600;
+    margin-bottom: var(--space-lg);
+    animation: pulse 2s ease-in-out infinite;
+}
+
+.cta-note {
+    margin-top: var(--space-lg);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9375rem;
+}
+
+/* Footer Contact Info */
+.footer-contact-info {
+    margin-top: var(--space-md);
+}
+
+.footer-contact-info p {
+    margin-bottom: var(--space-xs);
+}
+
+.footer-contact-info a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-contact-info a:hover {
+    color: var(--accent);
+}
+
+/* Scroll Reveal Animations for New Sections */
+.pricing-card,
+.comparison-table,
+.faq-item {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pricing-card.active,
+.comparison-table.active,
+.faq-item.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================================
+   MOBILE FIXES
+   ======================================== */
+
+/* Hide/show nav button text on mobile */
+.nav-cta-short {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .nav-cta-full {
+        display: none;
+    }
+    
+    .nav-cta-short {
+        display: inline;
+    }
+    
+    .nav-menu {
+        gap: var(--space-xs);
+    }
+    
+    .btn-small {
+        padding: 0.625rem 1rem;
+        font-size: 0.875rem;
+    }
+}
+
+/* Fix comparison table alignment on mobile */
+@media (max-width: 768px) {
+    .comparison-row {
+        grid-template-columns: 1.5fr 1fr 1fr;
+    }
+    
+    .comparison-cell {
+        padding: var(--space-sm);
+        font-size: 0.8125rem;
+    }
+    
+    /* Ensure all cells align properly */
+    .comparison-cell:not(:first-child) {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+    
+    /* Fix for SVG icons in comparison */
+    .comparison-cell svg {
+        margin: 0 auto;
+    }
+    
+    /* Ensure text wraps properly */
+    .comparison-cell:first-child {
+        font-size: 0.75rem;
+        line-height: 1.3;
+    }
+}
+
+/* Improve FAQ mobile experience */
+@media (max-width: 768px) {
+    .faq-question {
+        padding: var(--space-md);
+        font-size: 1rem;
+    }
+    
+    .faq-answer {
+        font-size: 0.9375rem;
+    }
+    
+    .faq-item.active .faq-answer {
+        padding: 0 var(--space-md) var(--space-md);
+    }
+}
+
+/* Ensure FAQ is clearly clickable */
+.faq-question {
+    -webkit-tap-highlight-color: transparent;
+}
+
+.faq-item {
+    cursor: pointer;
+}
+
+/* Add visual feedback for FAQ click */
+.faq-question:active {
+    background: var(--off-white);
+}
+
+/* ========================================
+   SIMPLIFIED FAQ (Always Open)
+   ======================================== */
+
+.faq-item-static {
+    background: var(--white);
+    border-radius: var(--radius-md);
+    padding: var(--space-lg);
+    margin-bottom: var(--space-md);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+}
+
+.faq-item-static:hover {
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.faq-question-static {
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--secondary);
+    margin-bottom: var(--space-sm);
+}
+
+.faq-answer-static {
+    color: var(--gray-600);
+    line-height: 1.7;
+    margin: 0;
+}
+
+@media (max-width: 768px) {
+    .faq-item-static {
+        padding: var(--space-md);
+    }
+    
+    .faq-question-static {
+        font-size: 1rem;
+    }
+    
+    .faq-answer-static {
+        font-size: 0.9375rem;
+    }
+}
+
+/* ========================================
+   NAV BUTTON MOBILE FIX
+   ======================================== */
+
+@media (max-width: 768px) {
+    .nav-cta-btn {
+        padding: 0.5rem 0.875rem;
+        font-size: 0.8125rem;
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        gap: 0.25rem;
+    }
+    
+    .nav-link {
+        font-size: 0.875rem;
+    }
+    
+    .nav-cta-btn {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.75rem;
+    }
+}
+
+/* Solution Box */
+.solution-box {
+    max-width: 800px;
+    margin: var(--space-2xl) auto 0;
+    padding: var(--space-xl);
+    background: var(--off-white);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary);
+}
+
+.solution-box p {
+    margin: 0;
+    color: var(--gray-700);
+    line-height: 1.7;
+}
+
+.solution-box strong {
+    color: var(--secondary);
+}
+
+/* ========================================
+   PROFESSIONAL ADDITIONS
+   ======================================== */
+
+/* Pain Points Section */
+.pain-section {
+    background: var(--white);
+    padding: var(--space-3xl) 0;
+}
+
+.pain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--space-lg);
+    margin-top: var(--space-2xl);
+}
+
+.pain-card {
+    padding: var(--space-xl);
+    background: var(--off-white);
+    border-radius: var(--radius-lg);
+    border-left: 4px solid var(--primary);
+    transition: var(--transition);
+}
+
+.pain-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.pain-icon {
+    font-size: 3rem;
+    margin-bottom: var(--space-md);
+}
+
+.pain-card h3 {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--secondary);
+    margin-bottom: var(--space-sm);
+}
+
+.pain-card p {
+    color: var(--gray-600);
+    line-height: 1.7;
+}
+
+/* Numbers Section */
+.numbers-section {
+    background: var(--secondary);
+    padding: var(--space-2xl) 0;
+}
+
+.numbers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: var(--space-xl);
+}
+
+.number-card {
+    text-align: center;
+}
+
+.number {
+    font-family: var(--font-display);
+    font-size: 3.5rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: var(--space-xs);
+}
+
+.number-label {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+/* Solution Section */
+.solution-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--space-2xl);
+    margin-top: var(--space-2xl);
+}
+
+.solution-stat-card {
+    background: var(--off-white);
+    padding: var(--space-xl);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--space-lg);
+    border-left: 4px solid var(--accent);
+}
+
+.stat-big {
+    font-family: var(--font-display);
+    font-size: 4rem;
+    font-weight: 800;
+    color: var(--secondary);
+    line-height: 1;
+    margin-bottom: var(--space-xs);
+}
+
+.stat-label-big {
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--primary);
+    margin-bottom: var(--space-sm);
+}
+
+.solution-stat-card p {
+    color: var(--gray-600);
+    line-height: 1.6;
+}
+
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.feature-item {
+    display: flex;
+    gap: var(--space-md);
+    padding: var(--space-md);
+    background: var(--white);
+    border-radius: var(--radius-md);
+    transition: var(--transition);
+}
+
+.feature-item:hover {
+    background: var(--off-white);
+    transform: translateX(8px);
+}
+
+.feature-item svg {
+    width: 24px;
+    height: 24px;
+    stroke: var(--accent);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.feature-item strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--secondary);
+    margin-bottom: var(--space-xs);
+}
+
+.feature-item p {
+    color: var(--gray-600);
+    line-height: 1.6;
+    font-size: 0.9375rem;
+}
+
+/* About Section Updates */
+.about-content-grid {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-text p {
+    color: var(--gray-700);
+    line-height: 1.8;
+    margin-bottom: var(--space-md);
+    font-size: 1.0625rem;
+}
+
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+    margin-top: var(--space-2xl);
+    padding-top: var(--space-xl);
+    border-top: 2px solid var(--gray-200);
+}
+
+.about-stat {
+    text-align: center;
+}
+
+.about-stat strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: var(--space-xs);
+}
+
+.about-stat span {
+    color: var(--gray-600);
+    font-size: 0.9375rem;
+}
+
+/* Mobile Responsive */
+@media (max-width: 968px) {
+    .solution-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .pain-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .numbers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .about-stats {
+        grid-template-columns: 1fr;
+        gap: var(--space-md);
+    }
+}
+
+@media (max-width: 768px) {
+    .stat-big {
+        font-size: 3rem;
+    }
+    
+    .number {
+        font-size: 2.5rem;
+    }
+}
+
+/* X Icon for comparison table */
+.comparison-cell .x-icon {
+    stroke: #ef4444;
+}
+
+/* Animated numbers */
+@keyframes countUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stat-number,
+.number,
+.stat-big,
+.about-stat strong {
+    animation: countUp 0.8s ease-out;
+}
+
+/* Add counter animation class */
+.animate-counter {
+    animation: countUp 0.8s ease-out;
+}
+
+/* CTA Contact Options */
+.cta-contact-options {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-sm);
+    margin-top: var(--space-lg);
+}
+
+.cta-contact-options span {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.9375rem;
+}
+
+.cta-email {
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    font-size: 0.9375rem;
+}
+
+.cta-email:hover {
+    color: var(--primary);
+}
+
+/* Mobile: Fix comparison table alignment */
+@media (max-width: 768px) {
+    .comparison-table {
+        font-size: 0.875rem;
+    }
+    
+    .comparison-cell {
+        padding: var(--space-sm) var(--space-xs);
+    }
+    
+    /* Fix nav spacing on mobile */
+    .nav-wrapper {
+        padding: var(--space-sm) 0;
+    }
+    
+    .nav-menu {
+        gap: var(--space-sm);
+    }
+    
+    .nav-link {
+        font-size: 0.875rem;
+    }
+}
+
+/* Phone button - always show number */
+.cta-phone-btn {
+    white-space: nowrap;
+    padding: var(--space-sm) var(--space-lg) !important;
+    font-size: 1rem !important;
+    display: inline-flex !important;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+@media (max-width: 480px) {
+    .cta-phone-btn {
+        font-size: 0.875rem !important;
+        padding: var(--space-sm) var(--space-md) !important;
+    }
+}
+
+/* ========================================
+   COOKIE BANNER
+   ======================================== */
+
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--secondary);
+    color: var(--white);
+    padding: var(--space-lg);
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.2);
+    z-index: 9999;
+    transform: translateY(100%);
+    transition: transform 0.3s ease;
+}
+
+.cookie-banner.show {
+    transform: translateY(0);
+}
+
+.cookie-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-lg);
+}
+
+.cookie-content p {
+    margin: 0;
+    font-size: 0.9375rem;
+    line-height: 1.6;
+}
+
+.cookie-content strong {
+    display: inline-block;
+    margin-bottom: var(--space-xs);
+}
+
+.cookie-buttons {
+    flex-shrink: 0;
+}
+
+@media (max-width: 768px) {
+    .cookie-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* ========================================
+   NAV FIX - No Logo
+   ======================================== */
+
+.nav-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: var(--space-lg);
+}
+
+/* ========================================
+   CTA PHONE BUTTON - ALWAYS VISIBLE
+   ======================================== */
+
+.cta-phone-button {
+    display: inline-block;
+    padding: var(--space-sm) var(--space-xl);
+    background: var(--white);
+    color: var(--secondary);
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 1rem;
+    transition: var(--transition);
+    border: 2px solid var(--white);
+}
+
+.cta-phone-button:hover {
+    background: transparent;
+    color: var(--white);
+    border-color: var(--white);
+}
+
+@media (max-width: 480px) {
+    .cta-phone-button {
+        font-size: 0.875rem;
+        padding: var(--space-sm) var(--space-lg);
+    }
+}
+
+/* Logo only on desktop */
+.logo-desktop {
+    display: flex;
+}
+
+@media (max-width: 768px) {
+    .logo-desktop {
+        display: none;
+    }
+    
+    .nav-wrapper {
+        justify-content: center;
+    }
+}
+</style>
+</head>
+<body>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/4915565721676?text=Hey%20Felix%2C%20ich%20brauche%20eine%20Website!" 
+       class="whatsapp-button" target="_blank">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"/>
+        </svg>
+        <span>WhatsApp</span>
+    </a>
+
+    <!-- Cookie Consent Banner -->
+    <div id="cookie-banner" class="cookie-banner">
+        <div class="cookie-content">
+            <p><strong>🍪 Cookies</strong></p>
+            <p>Diese Website verwendet nur technisch notwendige Cookies. Keine Tracking-Cookies, keine Werbung.</p>
+            <div class="cookie-buttons">
+                <button id="accept-cookies" class="btn btn-primary btn-small">Verstanden</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#" class="logo logo-desktop">
+                    <div class="logo-icon">VW</div>
+                    <div class="logo-text">
+                        <span class="velo">Velo</span><span class="web">Web</span>
+                    </div>
+                </a>
+                <div class="nav-menu">
+                    <a href="#methode" class="nav-link">Methode</a>
+                    <a href="#projekte" class="nav-link">Projekte</a>
+                    <a href="#faq" class="nav-link">FAQ</a>
+                    <a href="#kontakt" class="btn btn-primary btn-small nav-cta-btn">
+                        <span class="nav-cta-full">Projekt anfragen</span>
+                        <span class="nav-cta-short">Anfrage</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="badge-dot"></span>
+                    Nur noch wenige Slots verfügbar
+                </div>
+                
+                <h1 class="hero-title">
+                    Deine Website bringt dir<br>
+                    <span class="gradient-text">keine Kunden?</span>
+                </h1>
+                
+                <p class="hero-text">
+                    Du hast Traffic, aber niemand kauft. Potenzielle Kunden klicken auf deine Anzeige, 
+                    landen auf deiner Website – und springen nach 3 Sekunden wieder ab. 
+                    Deine Website kostet dich Kunden.
+                </p>
+                
+                <div class="hero-cta">
+                    <a href="#kontakt" class="btn btn-primary btn-large">
+                        Projekt anfragen
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </a>
+                    <a href="#methode" class="btn btn-secondary btn-large">Mehr erfahren</a>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">20+</div>
+                        <div class="stat-label">Projekte</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Zufriedenheit</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">2</div>
+                        <div class="stat-label">Jahre Erfahrung</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pain Points Section -->
+    <section class="pain-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">
+                    Eine schlechte Website kostet dich<br>
+                    <span class="gradient-text">mehr als du denkst</span>
+                </h2>
+            </div>
+            
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <div class="pain-icon">💸</div>
+                    <h3>Verschenktes Marketing-Budget</h3>
+                    <p>Du zahlst für Google Ads, Social Media, Traffic. Aber die Leute landen auf deiner Website und kaufen nicht. Jeder Euro Marketing ist verschwendet.</p>
+                </div>
+                
+                <div class="pain-card">
+                    <div class="pain-icon">👻</div>
+                    <h3>Keine Online-Präsenz</h3>
+                    <p>Deine Konkurrenz wird bei Google gefunden. Du nicht. Potenzielle Kunden sehen dich gar nicht erst. Null Sichtbarkeit = Null Kunden.</p>
+                </div>
+                
+                <div class="pain-card">
+                    <div class="pain-icon">🎯</div>
+                    <h3>Besucher kaufen nicht</h3>
+                    <p>Hohe Bounce Rate, keine Conversions. Die Website sieht unprofessionell aus und niemand vertraut dir genug um zu kaufen. Traffic ≠ Umsatz.</p>
+                </div>
+                
+                <div class="pain-card">
+                    <div class="pain-icon">⏰</div>
+                    <h3>Verlorene Zeit</h3>
+                    <p>Während du 6 Monate auf die Agentur wartest, macht deine Konkurrenz Umsatz. Jeder Tag ohne funktionierende Website ist ein verlorener Tag.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section id="methode" class="solution-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-badge">Die Lösung</span>
+                <h2 class="section-title">
+                    Websites die Besucher<br>
+                    <span class="gradient-text">in Kunden verwandeln</span>
+                </h2>
+            </div>
+            
+            <div class="solution-content">
+                <div class="solution-left">
+                    <div class="solution-stat-card">
+                        <div class="stat-big">14</div>
+                        <div class="stat-label-big">Tage bis Launch</div>
+                        <p>Wenn beide Seiten gut mitarbeiten, bist du in maximal 2 Wochen online. Keine monatelangen Wartezeiten.</p>
+                    </div>
+                    
+                    <div class="solution-stat-card">
+                        <div class="stat-big">100%</div>
+                        <div class="stat-label-big">Custom Design</div>
+                        <p>Keine Templates. Keine Baukästen. Jedes Pixel wird individuell für dein Startup designed.</p>
+                    </div>
+                </div>
+                
+                <div class="solution-right">
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <svg viewBox="0 0 20 20" fill="none">
+                                <path d="M5 10L8 13L15 6" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <strong>Conversion-optimiert</strong>
+                                <p>Jedes Element ist darauf ausgelegt, aus Besuchern zahlende Kunden zu machen.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <svg viewBox="0 0 20 20" fill="none">
+                                <path d="M5 10L8 13L15 6" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <strong>SEO-ready</strong>
+                                <p>Erste Seite Google. Nicht dritte. Nicht irgendwann. Sondern von Tag 1.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <svg viewBox="0 0 20 20" fill="none">
+                                <path d="M5 10L8 13L15 6" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <strong>Ein Ansprechpartner</strong>
+                                <p>Du schreibst mir. Ich antworte. Keine 5 Leute die dein Business nicht verstehen.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="feature-item">
+                            <svg viewBox="0 0 20 20" fill="none">
+                                <path d="M5 10L8 13L15 6" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <div>
+                                <strong>Festpreis</strong>
+                                <p>Was ich dir sage, das zahlst du. Keine "unvorhergesehenen Kosten" am Ende.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Numbers Section -->
+    <section class="numbers-section">
+        <div class="container">
+            <div class="numbers-grid">
+                <div class="number-card">
+                    <div class="number">20+</div>
+                    <div class="number-label">Erfolgreiche Projekte</div>
+                </div>
+                
+                <div class="number-card">
+                    <div class="number">100%</div>
+                    <div class="number-label">Kundenzufriedenheit</div>
+                </div>
+                
+                <div class="number-card">
+                    <div class="number">14</div>
+                    <div class="number-label">Tage Durchschnitt</div>
+                </div>
+                
+                <div class="number-card">
+                    <div class="number">2</div>
+                    <div class="number-label">Jahre Erfahrung</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-badge">Prozess</span>
+                <h2 class="section-title">
+                    Von der Anfrage zum Launch<br>
+                    <span class="gradient-text">in 4 klaren Schritten</span>
+                </h2>
+            </div>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Strategie-Call</h3>
+                        <p>30 Minuten. Du erzählst mir von deinem Startup, ich stelle Fragen. Wir klären ob's passt und wie der Plan aussieht.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Konzept & Design</h3>
+                        <p>Ich erstelle das Design-Konzept. Du gibst Feedback. Wir ändern es bis es perfekt ist. Dauert 3-5 Tage.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Entwicklung</h3>
+                        <p>Ich baue die Website. Du bekommst Live-Updates und kannst jederzeit Feedback geben. Dauert 7-10 Tage.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Launch & Support</h3>
+                        <p>Finale Tests, dann geht's live. 30 Tage Support inklusive. Danach kannst du mich jederzeit erreichen.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="comparison-section">
+        <div class="container">
+            <div class="section-header center">
+                <h2 class="section-title">
+                    VeloWeb vs. <span class="gradient-text">Andere</span>
+                </h2>
+            </div>
+            
+            <div class="comparison-table">
+                <div class="comparison-row header">
+                    <div class="comparison-cell"></div>
+                    <div class="comparison-cell highlight">VeloWeb</div>
+                    <div class="comparison-cell">Agenturen</div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="comparison-cell">Lieferzeit</div>
+                    <div class="comparison-cell highlight">14 Tage</div>
+                    <div class="comparison-cell">3-6 Monate</div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="comparison-cell">Ansprechpartner</div>
+                    <div class="comparison-cell highlight">1 Person (Felix)</div>
+                    <div class="comparison-cell">3-5 verschiedene</div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="comparison-cell">Design</div>
+                    <div class="comparison-cell highlight">100% Custom</div>
+                    <div class="comparison-cell">Template</div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="comparison-cell">Preistransparenz</div>
+                    <div class="comparison-cell highlight">
+                        <svg viewBox="0 0 20 20" fill="none">
+                            <path d="M5 10L8 13L15 6" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="comparison-cell">
+                        <svg viewBox="0 0 20 20" fill="none" class="x-icon">
+                            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="comparison-cell">Support danach</div>
+                    <div class="comparison-cell highlight">12 Monate inklusive</div>
+                    <div class="comparison-cell">Kostet extra</div>
+                </div>
+                
+                <div class="comparison-row">
+                    <div class="comparison-cell">Versteckte Kosten</div>
+                    <div class="comparison-cell highlight">
+                        <svg viewBox="0 0 20 20" fill="none" class="x-icon">
+                            <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="comparison-cell">
+                        <svg viewBox="0 0 20 20" fill="none">
+                            <path d="M5 10L8 13L15 6" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="projekte" class="about-section">
+        <div class="container">
+            <div class="about-content-grid">
+                <div class="about-text">
+                    <span class="section-badge">Über VeloWeb</span>
+                    <h2 class="section-title">
+                        Hi, ich bin Felix
+                    </h2>
+                    <p>Ich baue seit 2 Jahren Websites für Startups und Unternehmen. 20+ erfolgreiche Projekte, 100% zufriedene Kunden.</p>
+                    <p>Ich arbeite hauptsächlich mit Startups die gerade Funding bekommen haben und jetzt schnell professionell online gehen müssen. Kunden gewinnen, Marktpräsenz aufbauen, professionell wirken.</p>
+                    <p>Ich verspreche dir nicht das Blaue vom Himmel. Ich liefere was ich sage: Eine Website die Kunden bringt, in 14 Tagen, zum Festpreis.</p>
+                    
+                    <div class="about-stats">
+                        <div class="about-stat">
+                            <strong>20+</strong>
+                            <span>Projekte</span>
+                        </div>
+                        <div class="about-stat">
+                            <strong>100%</strong>
+                            <span>Zufriedenheit</span>
+                        </div>
+                        <div class="about-stat">
+                            <strong>2 Jahre</strong>
+                            <span>Erfahrung</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-badge">FAQ</span>
+                <h2 class="section-title">
+                    Häufige <span class="gradient-text">Fragen</span>
+                </h2>
+            </div>
+            
+            <div class="faq-list">
+                <div class="faq-item-static">
+                    <h3>Was kostet eine Website bei VeloWeb?</h3>
+                    <p>Das hängt vom Umfang deines Projekts ab. Im Strategie-Call besprechen wir deine Anforderungen und ich gebe dir einen klaren Festpreis. Keine versteckten Kosten.</p>
+                </div>
+                
+                <div class="faq-item-static">
+                    <h3>Wie kann ich sicher sein, dass die Qualität stimmt?</h3>
+                    <p>20+ erfolgreiche Projekte, 100% Kundenzufriedenheit, 2 Jahre Erfahrung. Ich zeige dir das Design bevor ich entwickle. Du bekommst genau was du willst.</p>
+                </div>
+                
+                <div class="faq-item-static">
+                    <h3>Warum bist du schneller als Agenturen?</h3>
+                    <p>Weil ich kein 20-Mann-Team koordinieren muss. Du arbeitest direkt mit mir. Keine Meetings über Meetings, keine Missverständnisse.</p>
+                </div>
+                
+                <div class="faq-item-static">
+                    <h3>Was ist mit SEO?</h3>
+                    <p>Deine Website wird so optimiert, dass du auf der ersten Seite von Google landest. Technisches SEO, Performance, Mobile-Optimierung – alles inklusive.</p>
+                </div>
+                
+                <div class="faq-item-static">
+                    <h3>Kann ich die Website später selbst bearbeiten?</h3>
+                    <p>Die ersten 12 Monate sind alle Änderungen und Updates inklusive. Danach läuft es als monatliches Abo weiter. So hast du immer Support und musst dich um nichts kümmern.</p>
+                </div>
+                
+                <div class="faq-item-static">
+                    <h3>Was wenn mir das Design nicht gefällt?</h3>
+                    <p>Dann passen wir es an. So oft bis es passt. Ich will dass du eine Website bekommst die du liebst.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section id="kontakt" class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <span class="urgency-badge">⏱️ Nur noch wenige Slots verfügbar</span>
+                
+                <h2 class="section-title white">
+                    Bereit für eine Website die<br>
+                    <span class="gradient-text">Kunden bringt?</span>
+                </h2>
+                
+                <p class="cta-text">
+                    Füll das Formular aus. Ich melde mich innerhalb weniger Stunden. 
+                    Wir besprechen dein Projekt. Wenn's passt, starten wir.
+                </p>
+                
+                <div class="cta-buttons">
+                    <a href="https://form.typeform.com/to/k7kaXkv5" class="btn btn-primary btn-large" target="_blank">
+                        Projekt anfragen
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L10 4M16 10L10 16" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="cta-contact-options">
+                    <span>Oder direkt:</span>
+                    <a href="mailto:veloweb.solutions@gmail.com" class="cta-email">veloweb.solutions@gmail.com</a>
+                    <a href="tel:+4915565721676" class="cta-phone-button">
+                        +49 1556 5721676
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">VW</div>
+                        <div class="logo-text">
+                            <span class="velo">Velo</span><span class="web">Web</span>
+                        </div>
+                    </div>
+                    <p>Custom Websites für Startups.<br>20+ Projekte. 100% Zufriedenheit. 2 Jahre Erfahrung.</p>
+                    <div class="footer-contact-info">
+                        <p>📧 <a href="mailto:veloweb.solutions@gmail.com">veloweb.solutions@gmail.com</a></p>
+                        <p>📞 <a href="tel:+4915565721676">+49 1556 5721676</a></p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Links</h4>
+                        <a href="#methode">Methode</a>
+                        <a href="#projekte">Projekte</a>
+                        <a href="#faq">FAQ</a>
+                        <a href="#kontakt">Kontakt</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 VeloWeb. Made with ☕ in Deutschland</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>// ========================================
+// VELOWEB - CLEAN JAVASCRIPT
+// ========================================
+
+document.addEventListener('DOMContentLoaded', function() {
+    
+    // ========== SMOOTH SCROLL ==========
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                const offsetTop = target.offsetTop - 80;
+                window.scrollTo({
+                    top: offsetTop,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    
+    // ========== NAV SCROLL EFFECT ==========
+    const nav = document.querySelector('.nav');
+    let lastScroll = 0;
+    
+    window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset;
+        
+        if (currentScroll > 50) {
+            nav.style.boxShadow = '0 2px 10px rgba(0,0,0,0.1)';
+        } else {
+            nav.style.boxShadow = 'none';
+        }
+        
+        lastScroll = currentScroll;
+    });
+    
+    // ========== FORM HANDLING ==========
+    const contactForm = document.getElementById('contactForm');
+    
+    if (contactForm) {
+        contactForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const formData = {
+                name: this.name.value,
+                email: this.email.value,
+                company: this.company.value,
+                message: this.message.value
+            };
+            
+            // Validation
+            if (!formData.name || !formData.email || !formData.message) {
+                alert('Bitte fülle alle Pflichtfelder aus.');
+                return;
+            }
+            
+            // Email validation
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(formData.email)) {
+                alert('Bitte gib eine gültige Email-Adresse ein.');
+                return;
+            }
+            
+            // Create mailto link as fallback
+            const subject = encodeURIComponent(`Veloweb Anfrage von ${formData.name}`);
+            const body = encodeURIComponent(
+                `Name: ${formData.name}\n` +
+                `Email: ${formData.email}\n` +
+                `Startup: ${formData.company || 'Nicht angegeben'}\n\n` +
+                `Nachricht:\n${formData.message}`
+            );
+            
+            // Show success message
+            const button = this.querySelector('button[type="submit"]');
+            const originalText = button.innerHTML;
+            button.innerHTML = '✓ Gesendet!';
+            button.style.background = '#10B981';
+            
+            // Open mailto
+            window.location.href = `mailto:veloweb.solutions@gmail.com?subject=${subject}&body=${body}`;
+            
+            // Reset form
+            setTimeout(() => {
+                contactForm.reset();
+                button.innerHTML = originalText;
+                button.style.background = '';
+            }, 3000);
+        });
+    }
+    
+    // ========== INTERSECTION OBSERVER FOR ANIMATIONS ==========
+    const observerOptions = {
+        threshold: 0.15,
+        rootMargin: '0px 0px -100px 0px'
+    };
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+            }
+        });
+    }, observerOptions);
+    
+    // Observe elements for scroll animations
+    document.querySelectorAll('.feature-card, .check-item, .benefit').forEach(el => {
+        el.classList.add('scroll-reveal');
+        observer.observe(el);
+    });
+    
+    // Observe process steps
+    document.querySelectorAll('.process-step').forEach(el => {
+        observer.observe(el);
+    });
+    
+    // Observe section titles
+    document.querySelectorAll('.section-title').forEach(el => {
+        observer.observe(el);
+    });
+    
+    // ========== ANIMATED COUNTERS ==========
+    function animateCounter(element, target) {
+        let current = 0;
+        const increment = target / 60; // 60 frames
+        const timer = setInterval(() => {
+            current += increment;
+            if (current >= target) {
+                element.textContent = target + (element.textContent.includes('%') ? '%' : '');
+                clearInterval(timer);
+            } else {
+                element.textContent = Math.floor(current) + (element.textContent.includes('%') ? '%' : '');
+            }
+        }, 16); // ~60fps
+    }
+    
+    // Trigger counters when hero stats are in view
+    const statsObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting && !entry.target.dataset.animated) {
+                entry.target.dataset.animated = 'true';
+                
+                const numbers = entry.target.querySelectorAll('.stat-number');
+                numbers.forEach(num => {
+                    const text = num.textContent;
+                    if (text.includes('%')) {
+                        animateCounter(num, 100);
+                    } else if (text === '14') {
+                        animateCounter(num, 14);
+                    } else if (text === '30') {
+                        animateCounter(num, 30);
+                    }
+                });
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    const heroStats = document.querySelector('.hero-stats');
+    if (heroStats) {
+        statsObserver.observe(heroStats);
+    }
+    
+    // ========== PARALLAX SCROLL EFFECT ==========
+    let ticking = false;
+    
+    window.addEventListener('scroll', () => {
+        if (!ticking) {
+            window.requestAnimationFrame(() => {
+                const scrolled = window.pageYOffset;
+                
+                // Parallax for section headers (desktop only)
+                if (window.innerWidth > 768) {
+                    document.querySelectorAll('.section-header').forEach((header, index) => {
+                        const rect = header.getBoundingClientRect();
+                        const scrollPercent = (window.innerHeight - rect.top) / window.innerHeight;
+                        
+                        if (scrollPercent > 0 && scrollPercent < 1) {
+                            const translateY = (1 - scrollPercent) * 30;
+                            header.style.transform = `translateY(${translateY}px)`;
+                        }
+                    });
+                }
+                
+                ticking = false;
+            });
+            
+            ticking = true;
+        }
+    });
+    
+    // ========== SMOOTH BUTTON RIPPLE EFFECT ==========
+    document.querySelectorAll('.btn').forEach(button => {
+        button.addEventListener('mouseenter', function(e) {
+            this.style.transform = 'translateY(-2px)';
+        });
+        
+        button.addEventListener('mouseleave', function(e) {
+            this.style.transform = 'translateY(0)';
+        });
+    });
+    
+    // ========== CARD TILT EFFECT (Desktop only) ==========
+    if (window.innerWidth > 768) {
+        document.querySelectorAll('.feature-card').forEach(card => {
+            card.addEventListener('mousemove', function(e) {
+                const rect = this.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 20;
+                const rotateY = (centerX - x) / 20;
+                
+                this.style.transform = `translateY(-8px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) rotateX(0) rotateY(0)';
+            });
+        });
+    }
+    
+    // ========== CONSOLE EASTER EGG ==========
+    console.log('%c🚀 VeloWeb', 'font-size: 20px; font-weight: bold; color: #FF6B35;');
+    console.log('%cInteressiert an einem Projekt?', 'font-size: 14px; color: #00D9FF;');
+    console.log('%cveloweb.solutions@gmail.com', 'font-size: 12px; color: #0A2540;');
+});
+
+// ========== PERFORMANCE OPTIMIZATION ==========
+// Disable animations on low-end devices
+if (navigator.hardwareConcurrency && navigator.hardwareConcurrency < 4) {
+    document.documentElement.style.setProperty('--transition', '0.15s ease');
+}
+// ========== SCROLL REVEAL FOR NEW SECTIONS ==========
+const newSectionsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+        }
+    });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.pricing-card, .comparison-table, .faq-item-static').forEach(el => {
+    newSectionsObserver.observe(el);
+});
+
+// ========== ANIMATED COUNTERS ==========
+function animateCounter(element, target, suffix = '', duration = 1500) {
+    const start = 0;
+    const increment = target / (duration / 16);
+    let current = start;
+    
+    const timer = setInterval(() => {
+        current += increment;
+        if (current >= target) {
+            element.textContent = target + suffix;
+            clearInterval(timer);
+        } else {
+            element.textContent = Math.floor(current) + suffix;
+        }
+    }, 16);
+}
+
+// Observe stat numbers and animate when visible
+const statsObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting && !entry.target.classList.contains('animated')) {
+            entry.target.classList.add('animated');
+            
+            const text = entry.target.textContent.trim();
+            
+            // Only animate numbers UP TO 10
+            if (text === '2') {
+                animateCounter(entry.target, 2);
+            } else if (text === '14') {
+                // Over 10 - show instantly
+                entry.target.textContent = '14';
+            } else if (text === '20+') {
+                // Over 10 - show instantly
+                entry.target.textContent = '20+';
+            } else if (text === '100%') {
+                // Over 10 - show instantly
+                entry.target.textContent = '100%';
+            }
+        }
+    });
+}, { threshold: 0.5 });
+
+// Observe all number elements
+document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('.stat-number, .number, .stat-big').forEach(el => {
+        statsObserver.observe(el);
+    });
+});
+
+// ========== COOKIE CONSENT ==========
+document.addEventListener('DOMContentLoaded', () => {
+    const cookieBanner = document.getElementById('cookie-banner');
+    const acceptBtn = document.getElementById('accept-cookies');
+    
+    // Check if user already accepted
+    if (!localStorage.getItem('cookies-accepted')) {
+        setTimeout(() => {
+            cookieBanner.classList.add('show');
+        }, 1000);
+    }
+    
+    // Accept cookies
+    acceptBtn.addEventListener('click', () => {
+        localStorage.setItem('cookies-accepted', 'true');
+        cookieBanner.classList.remove('show');
+    });
+});
+</script>
+</body>
+</html>
